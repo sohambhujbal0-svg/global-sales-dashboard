@@ -1,0 +1,30 @@
+REPOSITORY NAME
+global-sales-dashboard
+
+SHORT DESCRIPTION
+Interactive Excel Global Sales Dashboard using PivotTables, PivotCharts, slicers, formulas, and sales performance analysis.
+
+TOPICS
+excel
+excel-dashboard
+sales-dashboard
+data-analysis
+data-visualization
+pivot-tables
+pivot-charts
+microsoft-excel
+business-intelligence
+sales-analysis
+dashboard
+portfolio-project
+
+SUGGESTED COMMIT MESSAGE
+Add Global Sales Dashboard Excel project
+
+GITHUB STEPS
+1. Create a new public repository named: global-sales-dashboard
+2. Do not initialize it with a README (this package already includes one).
+3. Upload all files from this folder.
+4. Commit with: Add Global Sales Dashboard Excel project
+5. Add the repository description and topics listed above.
+6. Pin the repository on your GitHub profile if you are using it as a portfolio project.
